@@ -92,6 +92,20 @@ p a:hover, li a:hover { color: var(--moss); }
 }
 .btn-ghost:hover { background: var(--pale); }
 
+/* ── Credentials strip ─────────────────────────────────── */
+.credentials {
+  background: var(--white);
+  border-bottom: 1px solid var(--mist);
+  padding: 24px 0;
+}
+.credentials ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px 40px;
+}
+.credentials li { color: var(--bark); }
+
 /* ── NAV ───────────────────────────────────────────────── */
 nav {
   position: sticky;
